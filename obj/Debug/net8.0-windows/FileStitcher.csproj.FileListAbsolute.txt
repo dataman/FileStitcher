@@ -1,0 +1,14 @@
+C:\Projects\FileStitcher\obj\Debug\net8.0-windows\FileStitcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\FileStitcher\obj\Debug\net8.0-windows\FileStitcher.AssemblyInfoInputs.cache
+C:\Projects\FileStitcher\obj\Debug\net8.0-windows\FileStitcher.AssemblyInfo.cs
+C:\Projects\FileStitcher\obj\Debug\net8.0-windows\FileStitcher.csproj.CoreCompileInputs.cache
+C:\Projects\FileStitcher\bin\Debug\net8.0-windows\FileStitcher.exe
+C:\Projects\FileStitcher\bin\Debug\net8.0-windows\FileStitcher.deps.json
+C:\Projects\FileStitcher\bin\Debug\net8.0-windows\FileStitcher.runtimeconfig.json
+C:\Projects\FileStitcher\bin\Debug\net8.0-windows\FileStitcher.dll
+C:\Projects\FileStitcher\bin\Debug\net8.0-windows\FileStitcher.pdb
+C:\Projects\FileStitcher\obj\Debug\net8.0-windows\FileStitcher.dll
+C:\Projects\FileStitcher\obj\Debug\net8.0-windows\refint\FileStitcher.dll
+C:\Projects\FileStitcher\obj\Debug\net8.0-windows\FileStitcher.pdb
+C:\Projects\FileStitcher\obj\Debug\net8.0-windows\FileStitcher.genruntimeconfig.cache
+C:\Projects\FileStitcher\obj\Debug\net8.0-windows\ref\FileStitcher.dll
